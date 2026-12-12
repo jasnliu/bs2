@@ -1,0 +1,47 @@
+{
+ "auto": {
+  "decoder": "peak",
+  "threshold": 0.73,
+  "transition": false,
+  "weighted": 0.7830524999999999,
+  "clean": {
+   "joint": 6461,
+   "ref": 8188,
+   "extras": 1222,
+   "emitted": 8251,
+   "exact_f1": 0.78606
+  },
+  "loud": {
+   "joint": 298,
+   "ref": 413,
+   "extras": 42,
+   "emitted": 357,
+   "exact_f1": 0.77403
+  }
+ },
+ "cue": {
+  "decoder": "peak",
+  "threshold": 0.73,
+  "transition": false,
+  "weighted": 0.7868575,
+  "clean": {
+   "joint": 6400,
+   "ref": 8188,
+   "extras": 1089,
+   "emitted": 8057,
+   "exact_f1": 0.78793
+  },
+  "loud": {
+   "joint": 297,
+   "ref": 413,
+   "extras": 34,
+   "emitted": 345,
+   "exact_f1": 0.78364
+  }
+ },
+ "checkpoint": "k2100",
+ "weights_sha256": "1e408ffa420b9a01f99853fddd0d1cc6179117539a05d9c46ce5967de9c026dc",
+ "training": "runs/ready2-fit-kit/training.json",
+ "policy": "75% entire clean validation +25% +12dB validation exact F1, averaged across auto and named family",
+ "optional_timing": "quick / balanced(default) / confirm"
+}

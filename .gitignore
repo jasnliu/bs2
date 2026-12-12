@@ -1,0 +1,28 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.codex-ntfy/
+*.pyc
+
+# Local data, recordings, build products, and experiment artifacts are not published.
+/build/
+/data/
+/examples/
+/runs/
+/links.txt
+/models/optional/
+/note_length_v1/verification/
+/phrasing_v1/verification/
+*.wav
+*.raw
+*.mid
+*.sock
+
+# Local project instructions and configuration.
+/GOAL.md
+/PROCESS.md
+/.agents/
+/.codex/
+/.aws/
+.env
+.env.*

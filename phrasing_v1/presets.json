@@ -1,0 +1,148 @@
+{
+ "base": "bs2",
+ "presets": {
+  "original": {
+   "round": 1,
+   "arm": "base",
+   "threshold": 0.73,
+   "duration": 0,
+   "context": 0,
+   "memory": "adaptive",
+   "recover": false
+  },
+  "long": {
+   "round": 2,
+   "arm": "long",
+   "blend": 0.5,
+   "hold": 0,
+   "recover": true,
+   "threshold": 0.56
+  },
+  "shortspan": {
+   "round": 2,
+   "arm": "shortspan",
+   "blend": 0.5,
+   "hold": 0,
+   "recover": true,
+   "threshold": 0.56
+  },
+  "low-latency": {
+   "round": 2,
+   "arm": "shortspan",
+   "blend": 0.5,
+   "hold": 0,
+   "recover": true,
+   "threshold": 0.56
+  },
+  "threshold": {
+   "round": 1,
+   "arm": "base",
+   "threshold": 0.7,
+   "duration": 0,
+   "context": 0,
+   "memory": "adaptive",
+   "recover": false
+  },
+  "round1": {
+   "round": 1,
+   "arm": "duration",
+   "threshold": 0.7,
+   "duration": 1,
+   "context": 0,
+   "memory": "adaptive",
+   "recover": false
+  },
+  "round2": {
+   "round": 2,
+   "arm": "long",
+   "blend": 0.5,
+   "hold": 0,
+   "recover": true,
+   "threshold": 0.56
+  },
+  "selected": {
+   "round": 2,
+   "arm": "long",
+   "blend": 0.5,
+   "hold": 0,
+   "recover": true,
+   "threshold": 0.56
+  },
+  "hand-duration": {
+   "round": 1,
+   "arm": "duration",
+   "threshold": 0.7,
+   "duration": 1,
+   "context": 0,
+   "memory": "adaptive",
+   "recover": false
+  },
+  "hand-context": {
+   "round": 1,
+   "arm": "context",
+   "threshold": 0.68,
+   "duration": 0,
+   "context": 1.5,
+   "memory": "adaptive",
+   "recover": false
+  },
+  "hand-fixed": {
+   "round": 1,
+   "arm": "context-fixed",
+   "threshold": 0.68,
+   "duration": 0,
+   "context": 1.5,
+   "memory": "fixed",
+   "recover": false
+  },
+  "hand-both": {
+   "round": 1,
+   "arm": "both",
+   "threshold": 0.68,
+   "duration": 1,
+   "context": 1.5,
+   "memory": "adaptive",
+   "recover": false
+  },
+  "basic": {
+   "round": 2,
+   "arm": "basic",
+   "blend": 0.5,
+   "hold": 0,
+   "recover": true,
+   "threshold": 0.56
+  },
+  "duration": {
+   "round": 2,
+   "arm": "duration",
+   "blend": 0.5,
+   "hold": 0,
+   "recover": true,
+   "threshold": 0.56
+  },
+  "context": {
+   "round": 2,
+   "arm": "context",
+   "blend": 0.5,
+   "hold": 0,
+   "recover": true,
+   "threshold": 0.56
+  },
+  "both": {
+   "round": 2,
+   "arm": "both",
+   "blend": 0.5,
+   "hold": 0.9,
+   "recover": true,
+   "threshold": 0.48
+  },
+  "fixed": {
+   "round": 2,
+   "arm": "both-fixed",
+   "blend": 0.5,
+   "hold": 0,
+   "recover": true,
+   "threshold": 0.48
+  }
+ }
+}

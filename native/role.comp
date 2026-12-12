@@ -1,0 +1,17 @@
+#version 450
+layout(local_size_x=64) in;
+layout(set=0,binding=0,std430) buffer Arena { float z[]; };
+#ifndef NETS
+#define NETS 1u
+#endif
+const uint A=126, a=A+63*80, B=a+80, b=B+80*48, C=b+48, c=C+48*6, L=c+6, X=L*NETS, O=X+74*63;
+shared float invec[63]; shared float a1[80]; shared float a2[48];
+void main(){
+ uint lane=gl_LocalInvocationID.x, p=gl_WorkGroupID.x, w=gl_WorkGroupID.y*L;
+ if(lane<63) invec[lane]=(z[X+63*p+lane]-z[w+lane])/z[w+63+lane]; barrier();
+ for(uint i=lane;i<80;i+=64){ float v=z[w+a+i];for(uint k=0;k<63;k++)v+=invec[k]*z[w+A+80*k+i];a1[i]=max(0,v);}
+ barrier();
+ if(lane<48){float v=z[w+b+lane];for(uint k=0;k<80;k++)v+=a1[k]*z[w+B+48*k+lane];a2[lane]=max(0,v);}
+ barrier();
+ if(lane<6){float v=z[w+c+lane];for(uint k=0;k<48;k++)v+=a2[k]*z[w+C+6*k+lane];z[O+gl_WorkGroupID.y*74*6+6*p+lane]=v;}
+}

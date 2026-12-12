@@ -1,0 +1,83 @@
+{
+ "base": "bs2",
+ "default_attack": "both",
+ "presets": {
+  "activity": {
+   "mode": "activity",
+   "threshold": 0.35,
+   "confirm": 2,
+   "shift": -0.02,
+   "minage": 0.035
+  },
+  "fingerprint": {
+   "mode": "fingerprint",
+   "threshold": 0.085,
+   "confirm": 2,
+   "shift": -0.02,
+   "minage": 0.035
+  },
+  "learn_activity": {
+   "mode": "learn_activity",
+   "threshold": 0.43,
+   "confirm": 2,
+   "shift": 0,
+   "minage": 0.035
+  },
+  "learn_source": {
+   "mode": "learn_source",
+   "threshold": 0.43,
+   "confirm": 2,
+   "shift": 0,
+   "minage": 0.035
+  },
+  "learn_source_noage": {
+   "mode": "learn_source_noage",
+   "threshold": 0.43,
+   "confirm": 2,
+   "shift": 0,
+   "minage": 0.035
+  },
+  "learn_timbre": {
+   "mode": "learn_timbre",
+   "threshold": 0.43,
+   "confirm": 2,
+   "shift": 0,
+   "minage": 0.035
+  },
+  "ownership": {
+   "mode": "ownership",
+   "threshold": 0.25,
+   "confirm": 2,
+   "shift": -0.02,
+   "minage": 0.035
+  },
+  "rich_source": {
+   "mode": "rich_source",
+   "threshold": 0.25,
+   "confirm": 2,
+   "shift": -0.02,
+   "minage": 0.035
+  },
+  "round1": {
+   "mode": "fingerprint",
+   "threshold": 0.085,
+   "confirm": 2,
+   "shift": -0.02,
+   "minage": 0.035
+  },
+  "round2": {
+   "mode": "learn_timbre",
+   "threshold": 0.43,
+   "confirm": 2,
+   "shift": 0,
+   "minage": 0.035
+  },
+  "selected": {
+   "mode": "ownership",
+   "threshold": 0.25,
+   "confirm": 2,
+   "shift": -0.02,
+   "minage": 0.035
+  }
+ }
+}
