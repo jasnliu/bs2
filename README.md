@@ -1,6 +1,6 @@
 # bs2 — the soloist's performed MIDI line
 
-**For note lengths, use [the performed-length release](NOTE_LENGTHS.md):** `./length.sh file performance.wav -o data/out/solo.mid --notes data/out/solo.json`. It sends live attacks immediately and adds a separate estimated release. The original onset-only entrypoints remain available.
+**For full-song transcription with performed lengths and cleaner pauses, use [Foreground v1](FOREGROUND.md):** `./foreground.sh file performance.wav -o data/out/solo.mid --notes data/out/solo.json`. It follows the changing foreground automatically. The earlier [Note Lengths v1](NOTE_LENGTHS.md) remains available unchanged via `./length.sh`, as do the original onset-only entrypoints.
 
 One mono ensemble signal in; one unquantized, monophonic line of MIDI note-ons out. The same stateful detector runs on files and live input. **Experimental:** it still misses notes and follows accompaniment, especially with a loud kit. Do not use it as an unattended ground-truth labeler or connect it to a robot on the strength of a file replay. See [the new held-recording results](READY_RESULTS.md), [the original frozen baseline](RESULTS.md), and [recording provenance](research/ready2/REPRODUCE.md).
 
